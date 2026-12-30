@@ -9,3 +9,6 @@ All solved problems organized by pattern/category.
 
 ## Heap / Priority Queue
 - [Top K Frequent Elements](./LeetCode/Medium/Top%20K%20Frequent%20Elements) - *Medium*
+
+## Uncategorized
+- [Product of Array Except Self](./LeetCode/Medium/Product%20of%20Array%20Except%20Self) - *Medium*
