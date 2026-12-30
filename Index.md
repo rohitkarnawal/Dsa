@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Encode and Decode Strings](./GeeksForGeeks/Medium/Encode%20and%20Decode%20Strings) - *Medium*
 - [Group Anagrams](./LeetCode/Medium/Group%20Anagrams) - *Medium*
 
 ## Heap / Priority Queue
