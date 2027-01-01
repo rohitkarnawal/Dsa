@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Valid Sudoku](./LeetCode/Medium/Valid%20Sudoku) - *Medium*
 - [Encode and Decode Strings](./GeeksForGeeks/Medium/Encode%20and%20Decode%20Strings) - *Medium*
 - [Group Anagrams](./LeetCode/Medium/Group%20Anagrams) - *Medium*
 
