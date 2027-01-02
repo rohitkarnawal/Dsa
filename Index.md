@@ -13,3 +13,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Product of Array Except Self](./LeetCode/Medium/Product%20of%20Array%20Except%20Self) - *Medium*
+
+## Two Pointers
+- [Valid Palindrome](./LeetCode/Easy/Valid%20Palindrome) - *Easy*
